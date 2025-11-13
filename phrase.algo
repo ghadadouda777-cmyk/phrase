@@ -1,0 +1,22 @@
+algorithm phrase
+var 
+nbMots,nbVoyelles,nbCaracter,i:integer
+begin
+    write("saisir une phrase")
+    read(phrase)
+    nbCaracter=0
+    nbMots=0
+    nbVoyelles=0
+    i:=phrase[0]
+    while(phrase(i) <>".")
+        nbCaracter=nbCaracter+1
+        if(phrase[i]=" ")
+            nbMots=nbMots+1
+        if(phrase[i] in[a,e,y,u,i,o,A,E,Y,U,I,O])
+            nbVoyelles:=nbVoyelles+1
+        i:=i+1
+    end while
+    ecrire("la longueur de la phrase est : ",nbCaracter)
+    ecrire("le nbre des mots dans la phrase est : ",nbMots)
+    ecrire("le nbre de voyelle dans la phrase est : ",nbVoyelles)
+end
